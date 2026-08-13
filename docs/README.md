@@ -4,7 +4,7 @@
 | ❌ | 2025.10.14.700371.2-Rel-i343-Meteorite-2510 | Beta | 10-14-2025 | [HCS Worlds 2025](https://i.imgur.com/aVdBV3K.jpeg) |
 | ❌ | Unknown | Debug |   | [Unknown build test map](https://i.imgur.com/4Wjkz4L.png) |
 | ❌ | Unknown | Flight | 6-8-2026 | CU1 (Media Flight) |
-| ✅ | 2026.06.26.1097863.1-Rel-i343-Meteorite-2606-CU2 | Release | 7-25-2025 | CU2 |
+| ✅ | 2026.06.26.1097863.1-Rel-i343-Meteorite-2606-CU2 | Release | 6-26-2025 | CU2 (Preorder release) |
 | ✅ | 2026.07.25.1112544.4-Rel-i343-Meteorite-2607-CU3 | Release | 7-25-2025 | CU3 |
 
 # Halo: The Master Chief Collection
