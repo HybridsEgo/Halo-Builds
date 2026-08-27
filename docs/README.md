@@ -6,6 +6,7 @@
 | ❌ | Unknown | Flight | 6-8-2026 | CU1 (Media Flight) |
 | ✅ | 2026.06.26.1097863.1-Rel-i343-Meteorite-2606-CU2 | Release | 6-26-2025 | CU2 (Preorder release) |
 | ✅ | 2026.07.25.1112544.4-Rel-i343-Meteorite-2607-CU3 | Release | 7-25-2025 | CU3 |
+| ✅ | 2026.08.11.1121610.2-Rel-i343-Meteorite-2607-CU4 | Release | 7-25-2025 | CU4 |
 
 # Halo: The Master Chief Collection
 | Available | Build | Type | Version | Date | Notes |
