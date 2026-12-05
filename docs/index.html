@@ -34,31 +34,60 @@
     html.dark .markdown-section blockquote { color: #8b949e; border-color: #373e47; }
     html.dark .github-corner svg { fill: #2d333b; color: #16181d; }
     html.dark footer, html.dark footer * { color: #8b949e; }
-    #theme-toggle { position: fixed; right: 16px; bottom: 16px; z-index: 100; width: 40px; height: 40px;
-      border-radius: 50%; border: 1px solid #ccc; background: #fff; font-size: 20px; cursor: pointer; }
-    html.dark #theme-toggle { background: #2d333b; border-color: #444c56; }
+    #toggles { position: fixed; right: 16px; bottom: 16px; z-index: 100; display: flex; flex-direction: column; align-items: stretch; gap: 8px; }
+    #toggles button { height: 40px; padding: 0 14px; border-radius: 20px; border: 1px solid #ccc;
+      background: #fff; color: #333; font-size: 13px; cursor: pointer; }
+    html.dark #toggles button { background: #2d333b; border-color: #444c56; color: #c9d1d9; }
+    html.hide-ids .id-col { display: none; }
   </style>
   <script>
     (function () {
       var saved = localStorage.getItem('theme');
       var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
       if (dark) document.documentElement.classList.add('dark');
+      if (localStorage.getItem('ids') === 'hide') document.documentElement.classList.add('hide-ids');
     })();
   </script>
 </head>
 <body>
   <div id="app"></div>
-  <button id="theme-toggle" title="Toggle dark mode" aria-label="Toggle dark mode"></button>
+  <div id="toggles">
+    <button id="ids-toggle" title="Show/hide manifest, depot and media ids"></button>
+    <button id="theme-toggle" title="Toggle dark mode"></button>
+  </div>
   <script>
     (function () {
       var btn = document.getElementById('theme-toggle'), root = document.documentElement;
-      function icon() { btn.textContent = root.classList.contains('dark') ? '☀️' : '🌒'; }
+      function icon() { btn.textContent = root.classList.contains('dark') ? 'Light mode' : 'Dark mode'; }
       btn.onclick = function () {
         localStorage.setItem('theme', root.classList.toggle('dark') ? 'dark' : 'light');
         icon();
       };
       icon();
+      var ids = document.getElementById('ids-toggle');
+      function idsLabel() {
+        ids.textContent = (root.classList.contains('hide-ids') ? 'Show' : 'Hide') + ' manifest/media ids';
+      }
+      ids.onclick = function () {
+        localStorage.setItem('ids', root.classList.toggle('hide-ids') ? 'hide' : 'show');
+        idsLabel();
+      };
+      idsLabel();
     })();
+
+    var ID_COLUMNS = ['Base', 'Campaign', 'Multiplayer', 'MediaId', 'Manifest', 'Depot'];
+    function tagIdColumns() {
+      document.querySelectorAll('.markdown-section table').forEach(function (table) {
+        var cols = [];
+        table.querySelectorAll('thead th').forEach(function (th, i) {
+          if (ID_COLUMNS.indexOf(th.textContent.trim()) !== -1) cols.push(i);
+        });
+        if (!cols.length) return;
+        table.querySelectorAll('tr').forEach(function (tr) {
+          cols.forEach(function (i) { if (tr.children[i]) tr.children[i].classList.add('id-col'); });
+        });
+      });
+    }
   </script>
   <script>
     window.$docsify = {
@@ -67,6 +96,7 @@
       loadSidebar: true,
       loadFooter: true,
       coverpage: true,
+      plugins: [function (hook) { hook.doneEach(tagIdColumns); }],
     };
   </script>
   <script src="//cdn.jsdelivr.net/npm/docsify@4"></script>
