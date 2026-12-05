@@ -5,9 +5,61 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta charset="UTF-8">
   <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify/themes/buble.css" />
+  <style>
+    .markdown-section td:nth-last-child(-n+3) code { font-size: 0.7em; }
+
+    html.dark, html.dark body, html.dark .sidebar, html.dark section.cover { background: #16181d; color: #c9d1d9; }
+    html.dark section.cover { background: linear-gradient(to left bottom, #1e2a33 0%, #16181d 100%) !important; }
+    html.dark section.cover p, html.dark section.cover small { color: #8b949e; }
+    html.dark section.cover .cover-main > p:last-child a { border-color: #58a6ff; color: #58a6ff; }
+    html.dark section.cover .cover-main > p:last-child a:last-child { background: #1f6feb; border-color: #1f6feb; color: #fff; }
+    html.dark .sidebar { border-right: 1px solid #2d333b; }
+    html.dark .sidebar-nav a, html.dark .sidebar-nav strong, html.dark .sidebar-nav p { color: #adbac7; }
+    html.dark .sidebar li.active { background: #2d333b; }
+    html.dark .sidebar li.active > a, html.dark .sidebar-nav a:hover { color: #fff; }
+    html.dark .sidebar-toggle { background: rgba(22, 24, 29, .8); }
+    html.dark .sidebar-toggle span { background: #adbac7; }
+    html.dark .markdown-section, html.dark .markdown-section p, html.dark .markdown-section li,
+    html.dark .markdown-section td, html.dark .markdown-section th { color: #c9d1d9; }
+    html.dark .markdown-section h1, html.dark .markdown-section h2, html.dark .markdown-section h3,
+    html.dark .markdown-section h4, html.dark .markdown-section strong,
+    html.dark .markdown-section h1 a, html.dark .markdown-section h2 a, html.dark .markdown-section h3 a,
+    html.dark .markdown-section h1 span, html.dark .markdown-section h2 span, html.dark .markdown-section h3 span,
+    html.dark section.cover h1, html.dark section.cover h1 a, html.dark section.cover h1 span { color: #e6edf3; }
+    html.dark .markdown-section a, html.dark section.cover a { color: #58a6ff; }
+    html.dark .markdown-section td, html.dark .markdown-section th { border-color: #373e47; }
+    html.dark .markdown-section tr { background: #16181d; border-color: #373e47; }
+    html.dark .markdown-section tr:nth-child(2n) { background: #1e2228; }
+    html.dark .markdown-section code { background: #2d333b; color: #c9d1d9; }
+    html.dark .markdown-section blockquote { color: #8b949e; border-color: #373e47; }
+    html.dark .github-corner svg { fill: #2d333b; color: #16181d; }
+    html.dark footer, html.dark footer * { color: #8b949e; }
+    #theme-toggle { position: fixed; right: 16px; bottom: 16px; z-index: 100; width: 40px; height: 40px;
+      border-radius: 50%; border: 1px solid #ccc; background: #fff; font-size: 20px; cursor: pointer; }
+    html.dark #theme-toggle { background: #2d333b; border-color: #444c56; }
+  </style>
+  <script>
+    (function () {
+      var saved = localStorage.getItem('theme');
+      var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+      if (dark) document.documentElement.classList.add('dark');
+    })();
+  </script>
 </head>
 <body>
   <div id="app"></div>
+  <button id="theme-toggle" title="Toggle dark mode" aria-label="Toggle dark mode"></button>
+  <script>
+    (function () {
+      var btn = document.getElementById('theme-toggle'), root = document.documentElement;
+      function icon() { btn.textContent = root.classList.contains('dark') ? '☀️' : '🌒'; }
+      btn.onclick = function () {
+        localStorage.setItem('theme', root.classList.toggle('dark') ? 'dark' : 'light');
+        icon();
+      };
+      icon();
+    })();
+  </script>
   <script>
     window.$docsify = {
       el: "#app",
@@ -15,7 +67,6 @@
       loadSidebar: true,
       loadFooter: true,
       coverpage: true,
-      subMaxLevel: 2,
     };
   </script>
   <script src="//cdn.jsdelivr.net/npm/docsify@4"></script>
