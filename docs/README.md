@@ -2,7 +2,7 @@
 | --- | ------- |
 | ✅ | Available/released |
 | ❌ | Known to exist, not released |
-| ⚠️ | Known to exist, not released; likely no surviving copies exist |
+| ⚠️ | Known to have existed, not released; likely no surviving copies exist. |
 
 # Halo: Campaign Evolved
 | Available | Build | Type | Date | Notes |
