@@ -39,13 +39,37 @@
       background: #fff; color: #333; font-size: 13px; cursor: pointer; }
     html.dark #toggles button { background: #2d333b; border-color: #444c56; color: #c9d1d9; }
     html.hide-ids .id-col { display: none; }
+    #theme-toggle { display: none; }
+    .markdown-section h1 { margin-top: 80px; }
+    .markdown-section > h1:first-child { margin-top: 0; }
+    #toggles { right: 0; bottom: 0; padding: 60px 16px 16px 60px; }
+    #toggles button { opacity: 0; transition: opacity .2s; }
+    #toggles:hover button, #toggles button:focus-visible { opacity: 1; }
+
+    :root { --sb-bg: #fff; --sb-border: #dcdfe4; --sb-head: #f3f4f6; --sb-text: #34495e; --sb-muted: #6b7280; --sb-hover: #f6f8fa; --sb-active: #e8eef7; --sb-accent: #1f6feb; }
+    html.dark { --sb-bg: #1b1e24; --sb-border: #2d333b; --sb-head: #22262d; --sb-text: #adbac7; --sb-muted: #8b949e; --sb-hover: #22262d; --sb-active: #2d333b; --sb-accent: #58a6ff; }
+    .sidebar { padding: 16px 12px; }
+    .sidebar-nav > ul { margin: 0; padding: 0; }
+    .sidebar-nav > ul > li { list-style: none; margin: 0 0 14px; border: 0; border-radius: 0; background: var(--sb-bg); overflow: hidden; }
+    .sidebar-nav > ul > li > a, .sidebar-nav > ul > li > p, .sidebar-nav > ul > li > strong {
+      display: block; margin: 0; padding: 8px 12px; background: var(--sb-head); border-bottom: 0;
+      color: var(--sb-muted) !important; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; }
+    .sidebar-nav > ul > li > p a { color: inherit !important; font: inherit; text-decoration: none; }
+    .sidebar-nav > ul > li > ul { margin: 0; padding: 0; }
+    .sidebar-nav > ul > li > ul > li { list-style: none; margin: 0; }
+    .sidebar-nav li { line-height: 1.35; }
+    .sidebar-nav > ul > li > ul > li > a { display: block; padding: 6px 12px; border-left: 3px solid transparent; color: var(--sb-text) !important; font-size: 14px; text-decoration: none; }
+    .sidebar-nav > ul > li > ul > li > a:hover { background: var(--sb-hover); }
+    .sidebar .sidebar-nav > ul > li > ul > li.active, html.dark .sidebar .sidebar-nav > ul > li > ul > li.active { background: var(--sb-active); }
+    .sidebar .sidebar-nav > ul > li > ul > li.active > a { border-left-color: var(--sb-accent); font-weight: 600; }
+    .sidebar-nav ul ul ul { display: none; }
   </style>
   <script>
     (function () {
       var saved = localStorage.getItem('theme');
       var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
       if (dark) document.documentElement.classList.add('dark');
-      if (localStorage.getItem('ids') === 'hide') document.documentElement.classList.add('hide-ids');
+      document.documentElement.classList.add('hide-ids');
     })();
   </script>
 </head>
@@ -69,7 +93,7 @@
         ids.textContent = (root.classList.contains('hide-ids') ? 'Show' : 'Hide') + ' manifest/media ids';
       }
       ids.onclick = function () {
-        localStorage.setItem('ids', root.classList.toggle('hide-ids') ? 'hide' : 'show');
+        root.classList.toggle('hide-ids');
         idsLabel();
       };
       idsLabel();

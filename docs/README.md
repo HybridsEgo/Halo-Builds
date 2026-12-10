@@ -2,11 +2,11 @@
 | Available | Build | Type | Date | Notes |
 | --------- | ----- | ---- | ---- | ----- |
 | ❌ | 2025.10.14.700371.2-Rel-i343-Meteorite-2510 | Beta | 10-14-2025 | [HCS Worlds 2025](https://i.imgur.com/aVdBV3K.jpeg) |
-| ❌ | Unknown | Debug |   | [Unknown build test map](https://i.imgur.com/4Wjkz4L.png) |
+| ❌ | Unknown | Debug |   | [Unknown xbox build test map](https://i.imgur.com/4Wjkz4L.png) |
 | ❌ | Unknown | Flight | 6-8-2026 | CU1 (Media Flight) |
 | ✅ | 2026.06.26.1097863.1-Rel-i343-Meteorite-2606-CU2 | Release | 6-26-2025 | CU2 (Preorder release) |
 | ✅ | 2026.07.25.1112544.4-Rel-i343-Meteorite-2607-CU3 | Release | 7-25-2025 | CU3 |
-| ✅ | 2026.08.11.1121610.2-Rel-i343-Meteorite-2607-CU4 | Release | 7-25-2025 | CU4 |
+| ✅ | 2026.08.11.1121610.2-Rel-i343-Meteorite-2607-CU4 | Release | 8-11-2025 | CU4 |
 
 # Halo: The Master Chief Collection
 | Available | Build | Type | Version | Date | Notes | Base | Campaign | Multiplayer |
@@ -294,14 +294,14 @@
 | --------- | ----- | ---- | ---------- | ----- | ------- |
 | ❌ | 02872.06.04.20.2002.e3_2006 | | 4-20-2006 | [Deleted tweet?](https://i.imgur.com/RzWFmyx.jpeg) by @craftycodie | |
 | ✅ | 05241.06.09.21.1534.first_playt | Milestone | 9-21-2006 | None | |
-| ✅ | 06481.06.11.17.1330.alpha_relea | Multiplayer alpha | 11-17-2006 | Pimps at Sea | |
+| ✅ | 06481.06.11.17.1330.alpha_relea | Multiplayer alpha | 11-17-2006 | Pimps at Sea | 00000000000000000000000000000000 |
 | ✅ | 08117.07.03.07.1702.delta | Cache build | 3-7-2007 | None | |
 | ✅ | 08172.07.03.08.2240.delta | Cache build | 3-8-2007 | None | |
 | ✅ | 09699.07.05.01.1534.delta | Multiplayer beta | 5-1-2007 | None | |
 | ✅ | 10015.07.05.14.2217.delta | Multiplayer beta | 5-14-2007 | TU for 09699.07.05.01.1534.delta | |
 | ✅ | 11637.07.08.02.2348.release | | 8-2-2007 | None | |
 | ✅ | 11687.07.08.06.1504.main | DLC test | 8-6-2007 | DLC Halo3 Test DLC | |
-| ✅ | 11729.07.08.10.0021.main | Expo | 8-10-2007 | None | |
+| ✅ | 11729.07.08.10.0021.main | Expo | 8-10-2007 | None | 00000000000000000000000000000000 |
 | ✅ | 11855.07.08.20.2317.halo3_ship | Retail | 8-20-2007 | English | |
 | ❌ | 11855.07.08.20.2317.halo3_ship | Retail | 8-20-2007 | French | |
 | ❌ | 11855.07.08.20.2317.halo3_ship | Retail | 8-20-2007 | German | |
@@ -338,7 +338,7 @@
 | ❌ | 13895.09.04.27.2201.atlas_relea | French | 10-22-2009 | |
 | ❌ | 13895.09.04.27.2201.atlas_relea | German | 10-22-2009 | |
 | ❌ | 13895.09.04.27.2201.atlas_relea | Italian | 10-22-2009 | |
-| ✅ | 13895.09.04.27.2201.atlas_relea | Japanese | 10-22-2009 | |
+| ✅ | 13895.09.04.27.2201.atlas_relea | Japanese | 10-22-2009 | | 99C474D1E4FF6A1398A6936D7E199DE6 |
 | ❌ | 13895.09.04.27.2201.atlas_relea | Korean | 10-22-2009 | |
 | ❌ | 13895.09.04.27.2201.atlas_relea | Portuguese | 10-22-2009 | |
 | ❌ | 13895.09.04.27.2201.atlas_relea | Polish | 10-22-2009 | |
@@ -373,7 +373,7 @@
 | ⚠️ | 20190.12.09.05.0200.main | DLC | 9-9-2012 | Dumped from Test Chamber level DLC | N/A |
 | ⚠️ | 20703.12.09.16.0400.main | DLC | 9-16-2012 | Dumped from Test Chamber level DLC | N/A |
 | ⚠️ | 20744.12.09.18.0100.main | DLC | 9-18-2012 | Dumped from Test Chamber level DLC | N/A |
-| ✅ | 20810.12.09.22.1647.main | Chinese (Traditional) | 9-22-2012 | Retail | |
+| ✅ | 20810.12.09.22.1647.main | Chinese (Traditional) | 9-22-2012 | Retail | Disc 1: 002BBEF27B89BFD7D2E78A7B1C9D20BC<br>Disc 2: 707BB69FF0DD560ACF8A38B7761B5A0A |
 | ✅ | 20810.12.09.22.1647.main | English | 9-22-2012 | Retail | |
 | ❌ | 20810.12.09.22.1647.main | French | 9-22-2012 | Retail | |
 | ❌ | 20810.12.09.22.1647.main | German | 9-22-2012 | Retail | |
@@ -510,4 +510,4 @@
 # Halo Fireteam Raven
 | Available | Build | Type | Date | Notes | 
 | --------- | ----- | ---- | ---- | ----- |
-| ✅ | 5506_P2 | Flight | | |
+| ✅ | 5506_P2 | Release? | | |
