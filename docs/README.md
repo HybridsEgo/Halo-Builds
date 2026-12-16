@@ -13,6 +13,7 @@
 | ✅ | 2026.06.26.1097863.1-Rel-i343-Meteorite-2606-CU2 | Release | 6-26-2025 | CU2 (Preorder release) |
 | ✅ | 2026.07.25.1112544.4-Rel-i343-Meteorite-2607-CU3 | Release | 7-25-2025 | CU3 |
 | ✅ | 2026.08.11.1121610.2-Rel-i343-Meteorite-2607-CU4 | Release | 8-11-2025 | CU4 |
+| ✅ | 2026.12.01.1171633.4-Rel-i343-Meteorite-2611-CU5 | Release | 12-01-2025 | CU5 (Firefight & EAC update) |
 
 # Halo: The Master Chief Collection
 | Available | Build | Type | Version | Date | Notes | Base | Campaign | Multiplayer |
@@ -260,8 +261,8 @@
 | ✅ | 11860.10.07.24.0147.omaha_relea | Korean | 7-24-2010 | NTSCJ | 61A1F73AB1D1F4E70F255BCD0F6E5B5E |
 | ✅ | 11860.10.07.24.0147.omaha_relea | Portuguese | 7-24-2010 | NTSC | FD8573EBD621254AF649E9851826D881 |
 | ❌ | 11860.10.07.24.0147.omaha_relea | Polish | 7-24-2010 | PAL | N/A |
-| ✅ | 11860.10.07.24.0147.omaha_relea | Spanish (Mexican) | 7-24-2010 | NTSC | 3034EDCC9AB5D62738495F1642D18BEE |
-| ❌ | 11860.10.07.24.0147.omaha_relea | Spanish (Traditional) | 7-24-2010 | PAL | N/A |
+| ❌ | 11860.10.07.24.0147.omaha_relea | Spanish (Mexican) | 7-24-2010 | NTSC | N/A |
+| ✅ | 11860.10.07.24.0147.omaha_relea | Spanish (Traditional) | 7-24-2010 | PAL | 3034EDCC9AB5D62738495F1642D18BEE |
 | ✅ | 11860.10.07.24.0147.omaha_relea | Partner Discs (Silver Variant) | 7-24-2010 | XGD3 beta | DBBADFEBE890F4FAD1126638FFFFFDEB |
 | ✅ | 11860.10.07.24.0147.omaha_relea | Partner Discs (Green Variant) | 7-24-2010 | XGD3 beta | DBBADFEBE890F4FAD1126638FFFFFDEB |
 | ✅ | 11860.10.07.24.0147.omaha_relea | Partner Discs (Alternate Silver Variant) | 7-24-2010 | HCDF beta | N/A |
@@ -282,18 +283,25 @@
 ## Title updates
 > | MediaId | Base Version | Link | Notes |
 > | ------- | ------------ | ---- | ----- |
-> | 046D17EE | 00000002 | [Link]()| French |
-> | 05059954 | 00000011 | [Link]()| None |
-> | 25148C14 | 00000007 | [Link]()| None |
-> | 31D86FE7 | 0000000D | [Link]()| None |
-> | 42D18BEE | 00000009 | [Link]()| Spanish (Mexican) |
-> | 566C10D3 | 00000001 | [Link]()| English & Chinese (Traditional) |
-> | 56D002AE | 00000004 | [Link]()| Italian |
-> | 585FC053 | 0000000B | [Link]()| None |
-> | 5B7A8B59 | 00000013 | [Link]()| None |
-> | 61F099B6 | 00000003 | [Link]()| German |
-> | 63681F4C | 0000000A | [Link]()| None |
-> | 00394009 | 00000067 | [Link]()| CEA |
+> | 046D17EE | 00000002 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/046D17EE.7z)| French |
+> | 05059954 | 00000011 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/05059954.7z)| None |
+> | 25148C14 | 00000007 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/25148C14.7z)| None |
+> | 31D86FE7 | 0000000D | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/31D86FE7.7z)| None |
+> | 42D18BEE | 00000009 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/42D18BEE.7z)| Spanish (Traditional) |
+> | 566C10D3 | 00000001 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/566C10D3.7z)| English & Chinese (Traditional) |
+> | 56D002AE | 00000004 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/56D002AE.7z)| Italian |
+> | 4896578C | 00000005 | ❌ | Japanese |
+> | 0F6E5B5E | 00000006 | ❌ | Korean |
+> | 1826D881 | 00000008 | ❌ | Portuguese |
+> | FFFFFDEB | 00000013 | ❌ | Partner Discs |
+> | 585FC053 | 0000000B | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/585FC053.7z)| None |
+> | 5B7A8B59 | 00000013 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/5B7A8B59.7z)| None |
+> | 61F099B6 | 00000003 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/61F099B6.7z)| German |
+> | 63681F4C | 0000000A | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/63681F4C.7z)| None |
+> | 00394009 | 00000067 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/00394009/TU1.7z) [TU2](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/00394009/TU2.7z) | CEA |
+> | 66ED1214 | 00000103 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/66ED1214/TU1.7z) | Pre-Beta |
+> | N/A | N/A | ❌ | Spanish (Mexican) |
+> | N/A | N/A | ❌ | Polish |
 
 # Halo 3
 | Available | Build | Type | Date | Notes | MediaId |
@@ -323,18 +331,18 @@
 ## Title updates
 > | MediaId | Base Version | Link | Notes |
 > | ------- | ------------ | ---- | ----- |
-> | 1B3DCDA5 | 00000008 | | |
-> | 1CDE207A | 0000002C | | |
-> | 266FAB17 | 00000007 | | |
-> | 38EE4C8B | 0000003B | | |
-> | 3DFC2730 | 00000005 | | |
-> | 543B3F61 | 00000002 | | |
-> | 580B4651 | 00000003 | | |
-> | 5FB8D7D8 | 0000000A | | |
-> | 699E0227 | 0000002A | | |
-> | 699E0227 | 0000002F | | |
-> | 77C91AB1 | 00000006 | | |
-> | 7CC94155 | 00000009 | | |
+> | 1B3DCDA5 | 00000008 | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/1B3DCDA5.7z) | |
+> | 1CDE207A | 0000002C | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/1CDE207A.7z) | |
+> | 266FAB17 | 00000007 | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/266FAB17.7z) | |
+> | 38EE4C8B | 0000003B | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/38EE4C8B.7z) | |
+> | 3DFC2730 | 00000005 | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/3DFC2730.7z) | |
+> | 543B3F61 | 00000002 | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/543B3F61.7z) | |
+> | 580B4651 | 00000003 | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/580B4651.7z) | |
+> | 5FB8D7D8 | 0000000A | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/5FB8D7D8.7z) | |
+> | 699E0227 | 0000002A | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/699E0227.7z) | |
+> | 699E0227 | 0000002F | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/699E0227.7z) | |
+> | 77C91AB1 | 00000006 | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/77C91AB1.7z) | |
+> | 7CC94155 | 00000009 | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/7CC94155.7z) | |
 
 # Halo 3: ODST
 | Available | Build | Type | Date | Notes | MediaId |
@@ -400,18 +408,18 @@
 ## Title updates
 > | MediaId | Base Version | Link | Notes |
 > | ------- | ------------ | ---- | ----- |
-> | 1C9D20BC | 0000000F | | |
-> | 1F887267 | 00000021 | | |
-> | 1F887267 | 00000021 | | |
-> | 21F53396 | 0000001A | | |
-> | 3034DA81 | 00000026 | | |
-> | 30AA21F9 | 00000016 | | |
-> | 38AA21C2 | 0000001C | | |
-> | 4277ACB5 | 00000010 | | |
-> | 4CB283E9 | 0000000A | | |
-> | 4E5FE623 | 0000000C | | |
-> | 60AF2E00 | 00000027 | | |
-> | 6692453C | 00000013 | | |
+> | 1C9D20BC | 0000000F | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/1C9D20BC/TU1.7z) [TU2](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/1C9D20BC/TU2.7z) [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/1C9D20BC/TU3.7z) [TU4](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/1C9D20BC/TU4.7z) [TU5](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/1C9D20BC/TU5.7z) [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/1C9D20BC/TU6.7z) TU10 | |
+> | 1F887267 | 00000021 | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/1F887267/TU3.7z) [TU4](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/1F887267/TU4.7z) [TU5](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/1F887267/TU5.7z) [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/1F887267/TU6.7z) TU10 | |
+> | 1F887267 | 00000021 | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/1F887267/TU3.7z) [TU4](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/1F887267/TU4.7z) [TU5](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/1F887267/TU5.7z) [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/1F887267/TU6.7z) TU10 | |
+> | 21F53396 | 0000001A | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/21F53396/TU1.7z) [TU2](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/21F53396/TU2.7z) [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/21F53396/TU3.7z) [TU4](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/21F53396/TU4.7z) [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/21F53396/TU6.7z) TU10 | |
+> | 3034DA81 | 00000026 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/3034DA81/TU1.7z) [TU2](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/3034DA81/TU2.7z) [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/3034DA81/TU3.7z) [TU4](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/3034DA81/TU4.7z) [TU5](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/3034DA81/TU5.7z) [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/3034DA81/TU6.7z) | |
+> | 30AA21F9 | 00000016 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/30AA21F9/TU1.7z) [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/30AA21F9/TU3.7z) [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/30AA21F9/TU6.7z) TU10 | |
+> | 38AA21C2 | 0000001C | [TU4](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/38AA21C2/TU4.7z) [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/38AA21C2/TU6.7z) TU10 | |
+> | 4277ACB5 | 00000010 | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/4277ACB5/TU3.7z) [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/4277ACB5/TU6.7z) | |
+> | 4CB283E9 | 0000000A | TU10 | |
+> | 4E5FE623 | 0000000C | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/4E5FE623/TU1.7z) [TU2](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/4E5FE623/TU2.7z) [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/4E5FE623/TU3.7z) [TU4](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/4E5FE623/TU4.7z) [TU5](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/4E5FE623/TU5.7z) [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/4E5FE623/TU6.7z) TU10 | |
+> | 60AF2E00 | 00000027 | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/60AF2E00/TU3.7z) [TU5](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/60AF2E00/TU5.7z) [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/60AF2E00/TU6.7z) TU10 | |
+> | 6692453C | 00000013 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/6692453C/TU1.7z) [TU2](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/6692453C/TU2.7z) [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/6692453C/TU3.7z) [TU4](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/6692453C/TU4.7z) [TU5](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/6692453C/TU5.7z) [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo4/6692453C/TU6.7z) TU10 | |
 
 # Halo 5
 | Available | Build | Type | Version | Date | Notes |
