@@ -326,6 +326,8 @@
 | ❌ | 11855.07.08.20.2317.halo3_ship | Retail | 8-20-2007 | Polish | |
 | ✅ | 11855.07.08.20.2317.halo3_ship | Retail | 8-20-2007 | Spanish (Mexican) | F092486C1870F97003726C033DFC2730 |
 | ✅ | 11855.07.08.20.2317.halo3_ship | Retail | 8-20-2007 | Spanish (Traditional) | 9C9C05F7F0A017F37CAD59307CC94155 |
+| ✅ | | Release | 9-25-2007 | Essentials (NTSC / NTSC-J) | 0DD0658A4E22BECB3EAF8BD86A31E17E |
+| ✅ | | Release | 9-26-2007 | Essentials (PAL) | 7ECF59CF8AD98E440597EB7671181086 |
 | ✅ | 11856.07.08.20.2332.release | Epsilon | 8-20-2007 | None | |
 
 ## Title updates
@@ -357,6 +359,8 @@
 | ❌ | 13895.09.04.27.2201.atlas_relea | Polish | 10-22-2009 | |
 | ❌ | 13895.09.04.27.2201.atlas_relea | Spanish (Mexican) | 10-22-2009 | |
 | ✅ | 13895.09.04.27.2201.atlas_relea | Spanish (Traditional) | 10-22-2009 | | AEDC6C306525708C366C764A23E54613 |
+| ✅ | 11855.07.08.20.2317.halo3_ship | Release | 10-22-2009 | Mythic (NTSC) | 7277B9D22366B09FF85D94E200D91BBA |
+| ✅ | 11855.07.08.20.2317.halo3_ship | Release | 10-22-2009 | Mythic (PAL / NTSC-J) | 6E8D376B1B1194F982BF0AA02D357FF4 |
 
 # Halo 4
 | Available | Build | Type | Date | Notes | MediaId |
@@ -440,13 +444,20 @@
 | ✅ | Untracked | Delta | 1.1.11480.2 | N/A | None |
 
 # Halo wars
-| Available | Build | Type | Date | Notes |
-| --------- | ----- | ---- | ---- | ----- |
-| ✅ | 093106 | Alpha | 2-21-2008 | |
-| ✅ | | | 11-06-2008 | |
-| ✅ | | | 11-21-2008 | |
-| ✅ | 153945 | | 12-12-2008 | |
-| ✅ | | | 11-09-2009 | Bonfire Studios Test Game |
+| Available | Build | Type | Date | Notes | MediaId |
+| --------- | ----- | ---- | ---- | ----- | ------- |
+| ✅ | 093106 | Alpha | 2-21-2008 | | |
+| ✅ | | San Fran Showcase / Demo | 11-06-2008 | | |
+| ✅ | 152826 | | 11-21-2008 | Build 1138 | |
+| ✅ | 153945 | | 12-12-2008 | Build 1163 | |
+| ✅ | | | 11-09-2009 | Bonfire Studios Test Game | |
+| ✅ | | Release | 2-26-2009 | Unconfirmed | 029E45E73EE4C35C4F14B86132B27560 |
+| ✅ | | Release | 2-27-2009 | English | 43AC4D81C9CB2EC37A0AAED93B7B2806 |
+| ✅ | | Release | 2-27-2009 | Unconfirmed | F18B4E7E73C0B252BDF827A332A65AF0 |
+| ✅ | | Release | 2-27-2009 | Unconfirmed | 1D3972DA214805C51867B78D6E86CA27 |
+| ✅ | | Release | 3-3-2009 | English | 320D3DC7DF96B5DD48B2BC6363AA304D |
+| ✅ | | Release | | English, Spanish, Polish, Czech, Hungarian | 50F9DBBB8FB73C664A2E2E492648B23F |
+| ❌ | | Release | 2-27-2009 | Unconfirmed | |
 
 # Halo Wars 2
 | Available | Build | Type | Date | Notes |
