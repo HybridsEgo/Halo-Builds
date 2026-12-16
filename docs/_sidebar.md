@@ -15,6 +15,7 @@
   - [Halo Wars](#halo-wars)
   - [Halo Wars 2](#halo-wars-2)
   - [Halo 2](#halo-2)
+  - [Halo 2 Vista](#halo-2-vista)
   - [Halo CE](#halo-ce)
   - [Halo Online](#halo-online)
   - [Halo Fireteam Raven](#halo-fireteam-raven)
