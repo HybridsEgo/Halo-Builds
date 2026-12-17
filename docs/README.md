@@ -330,6 +330,12 @@
 | ✅ | | Release | 9-26-2007 | Essentials (PAL) | 7ECF59CF8AD98E440597EB7671181086 |
 | ✅ | 11856.07.08.20.2332.release | Epsilon | 8-20-2007 | None | |
 
+# Halo 3 Essentials
+| Available | Build | Type | Date | Notes | MediaId |
+| --------- | ----- | ---- | ---------- | ----- | ------- |
+| ✅ | v0.0.0.3 | Release | 7-30-2007 | USA | 0DD0658A4E22BECB3EAF8BD86A31E17E |
+| ✅ | v0.0.0.4 | Release | 7-30-2007 | Europe | 7ECF59CF8AD98E440597EB7671181086 |
+
 ## Title updates
 > | MediaId | Base Version | Link | Notes |
 > | ------- | ------------ | ---- | ----- |
@@ -451,13 +457,12 @@
 | ✅ | 152826 | | 11-21-2008 | Build 1138 | |
 | ✅ | 153945 | | 12-12-2008 | Build 1163 | |
 | ✅ | | | 11-09-2009 | Bonfire Studios Test Game | |
-| ✅ | | Release | 2-26-2009 | Unconfirmed | 029E45E73EE4C35C4F14B86132B27560 |
-| ✅ | | Release | 2-27-2009 | English | 43AC4D81C9CB2EC37A0AAED93B7B2806 |
-| ✅ | | Release | 2-27-2009 | Unconfirmed | F18B4E7E73C0B252BDF827A332A65AF0 |
-| ✅ | | Release | 2-27-2009 | Unconfirmed | 1D3972DA214805C51867B78D6E86CA27 |
-| ✅ | | Release | 3-3-2009 | English | 320D3DC7DF96B5DD48B2BC6363AA304D |
-| ✅ | | Release | | English, Spanish, Polish, Czech, Hungarian | 50F9DBBB8FB73C664A2E2E492648B23F |
-| ❌ | | Release | 2-27-2009 | Unconfirmed | |
+| ✅ | | Retail | 2-26-2009 | English | 320D3DC7DF96B5DD48B2BC6363AA304D |
+| ✅ | | Retail | 2-26-2009 | Unconfirmed | 029E45E73EE4C35C4F14B86132B27560 |
+| ✅ | | Retail | 2-26-2009 | Unconfirmed | F18B4E7E73C0B252BDF827A332A65AF0 |
+| ✅ | | Retail | 2-26-2009 | Unconfirmed | 1D3972DA214805C51867B78D6E86CA27 |
+| ✅ | | Retail | 2-26-2009 | Unconfirmed | 43AC4D81C9CB2EC37A0AAED93B7B2806 |
+| ✅ | | Retail | 2-26-2009 | Unconfirmed | 50F9DBBB8FB73C664A2E2E492648B23F |
 
 # Halo Wars 2
 | Available | Build | Type | Date | Notes |
