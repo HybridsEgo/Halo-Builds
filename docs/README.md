@@ -3,6 +3,7 @@
 | ✅ | Available/released. |
 | ❌ | Known to exist, not released. |
 | ⚠️ | Known to have existed, not released; likely no surviving copies exist. |
+| ❓ | Unverified. |
 
 # Halo: Campaign Evolved
 | Available | Build | Type | Date | Notes |
@@ -944,8 +945,6 @@
 | ❌ | 11855.07.08.20.2317.halo3_ship | Retail | 8-20-2007 | Polish | |
 | ✅ | 11855.07.08.20.2317.halo3_ship | Retail | 8-20-2007 | Spanish (Mexican) | F092486C1870F97003726C033DFC2730 |
 | ✅ | 11855.07.08.20.2317.halo3_ship | Retail | 8-20-2007 | Spanish (Traditional) | 9C9C05F7F0A017F37CAD59307CC94155 |
-| ✅ | | Release | 9-25-2007 | Essentials (NTSC / NTSC-J) | 0DD0658A4E22BECB3EAF8BD86A31E17E |
-| ✅ | | Release | 9-26-2007 | Essentials (PAL) | 7ECF59CF8AD98E440597EB7671181086 |
 | ✅ | 11856.07.08.20.2332.release | Epsilon | 8-20-2007 | None | |
 | ❓ | 11860.07.08.30.1342.main | | 8-30-2007 | Unverified | |
 | ❓ | 11863.07.10.22.1345.main | | 10-22-2007 | Unverified | |
