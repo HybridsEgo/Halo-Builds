@@ -14,6 +14,7 @@
 | ✅ | 2026.07.25.1112544.4-Rel-i343-Meteorite-2607-CU3 | Release | 7-25-2025 | CU3 |
 | ✅ | 2026.08.11.1121610.2-Rel-i343-Meteorite-2607-CU4 | Release | 8-11-2025 | CU4 |
 | ✅ | 2026.12.01.1171633.4-Rel-i343-Meteorite-2611-CU5 | Release | 12-01-2025 | CU5 (Firefight & EAC update) |
+| ✅ | 2026.12.15.1174353.4-Rel-i343-Meteorite-2611-CU5 | Release | 12-15-2025 | CU5 (Hotfix) |
 
 # Halo: The Master Chief Collection
 | Available | Build | Type | Version | Date | Notes | Base | Campaign | Multiplayer |
@@ -313,8 +314,8 @@
 | ✅ | 08172.07.03.08.2240.delta | Cache build | 3-8-2007 | None | |
 | ✅ | 09699.07.05.01.1534.delta | Multiplayer beta | 5-1-2007 | None | |
 | ✅ | 10015.07.05.14.2217.delta | Multiplayer beta | 5-14-2007 | TU for 09699.07.05.01.1534.delta | |
-| ❌ | 10832.07.06.21.2228.release | beta | 6-21-2007 | [Image](https://i.imgur.com/eVZqU5y.png) | |
-| ✅ | 11637.07.08.02.2348.release | | 8-2-2007 | None | |
+| ❌ | 10832.07.06.21.2228.release | Beta | 6-21-2007 | [Image](https://i.imgur.com/eVZqU5y.png) | |
+| ✅ | 11637.07.08.02.2348.release | Beta | 8-2-2007 | None | |
 | ✅ | 11687.07.08.06.1504.main | DLC test | 8-6-2007 | DLC Halo3 Test DLC | |
 | ✅ | 11729.07.08.10.0021.main | Expo | 8-10-2007 | None | 00000000000000000000000000000000 |
 | ✅ | 11855.07.08.20.2317.halo3_ship | Retail | 8-20-2007 | English | 8CEB1ABA7AC20BDAF62EEA16699E0227 |
@@ -331,12 +332,6 @@
 | ✅ | | Release | 9-26-2007 | Essentials (PAL) | 7ECF59CF8AD98E440597EB7671181086 |
 | ✅ | 11856.07.08.20.2332.release | Epsilon | 8-20-2007 | None | |
 
-# Halo 3 Essentials
-| Available | Build | Type | Date | Notes | MediaId |
-| --------- | ----- | ---- | ---------- | ----- | ------- |
-| ✅ | v0.0.0.3 | Release | 7-30-2007 | USA | 0DD0658A4E22BECB3EAF8BD86A31E17E |
-| ✅ | v0.0.0.4 | Release | 7-30-2007 | Europe | 7ECF59CF8AD98E440597EB7671181086 |
-
 ## Title updates
 > | MediaId | Base Version | Link | Notes |
 > | ------- | ------------ | ---- | ----- |
@@ -351,6 +346,12 @@
 > | 699E0227 | 0000002A<br>0000002F | [TU1/TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/699E0227.7z) | English |
 > | 77C91AB1 | 00000006 | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/77C91AB1.7z) | Korean |
 > | 7CC94155 | 00000009 | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/7CC94155.7z) | Spanish (Traditional) |
+
+# Halo 3 Essentials (Bouns Disc)
+| Available | Build | Type | Date | Notes | MediaId |
+| --------- | ----- | ---- | ---------- | ----- | ------- |
+| ✅ | v0.0.0.3 | Release | 7-30-2007 | USA | 0DD0658A4E22BECB3EAF8BD86A31E17E |
+| ✅ | v0.0.0.4 | Release | 7-30-2007 | Europe | 7ECF59CF8AD98E440597EB7671181086 |
 
 # Halo 3: ODST
 | Available | Build | Type | Date | Notes | MediaId |
