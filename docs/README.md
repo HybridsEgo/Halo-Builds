@@ -1,7 +1,7 @@
 | Key |   |
 | --- | ------- |
-| ✅ | Available/released |
-| ❌ | Known to exist, not released |
+| ✅ | Available/released. |
+| ❌ | Known to exist, not released. |
 | ⚠️ | Known to have existed, not released; likely no surviving copies exist. |
 
 # Halo: Campaign Evolved
