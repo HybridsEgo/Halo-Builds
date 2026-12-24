@@ -1464,6 +1464,8 @@
 | ✅ | HCEX 2011-07-21_17-53 | Prototype | 7-21-2011 | Code changelist 84258, art changelist 1647595 | N/A |
 | ✅ | X360_110728_1836_HCEX_branch_11_07_26_all_ | Prototype | 7-28-2011 | Code changelist 84513, art changelist 1653958 | N/A |
 | ✅ | 01.00.01.0563 (Oct 6 2011 21:41:11) | Retail | 10-6-2011 | Campaign | 634FE0D37A6A592D3B0C721100394009 |
+| ✅ | 01.00.01.0563 (Nov 3 2011 20:02:24) | TU1 | 11-3-2011 | Title update 1 | 634FE0D37A6A592D3B0C721100394009 |
+| ✅ | 01.00.01.0563 (Nov 14 2011 13:32:04) | TU2 | 11-14-2011 | Title update 2 | 634FE0D37A6A592D3B0C721100394009 |
 
 ## Title updates
 > | MediaId | Base Version | Link | Notes |
