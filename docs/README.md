@@ -1401,13 +1401,15 @@
 ## Title updates
 > | MediaId | Base Version | Link | Notes |
 > | ------- | ------------ | ---- | ----- |
-> | 63AA304D | 0000000A | [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/63AA304D.7z) | English |
+> | 63AA304D | 0000000A | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/63AA304D/TU3.7z) [TU4](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/63AA304D/TU4.7z) [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/63AA304D.7z) | English |
 > | 3B7B2806 | 00000002 | [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/3B7B2806.7z) | French |
-> | 2648B23F | 0000000B | [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/2648B23F.7z) | Multi |
+> | 2648B23F | 0000000B | [TU2](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/2648B23F/TU2.7z) [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/2648B23F/TU3.7z) [TU4](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/2648B23F/TU4.7z) [TU5](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/2648B23F/TU5.7z) [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/2648B23F.7z) | Multi |
 > | 32A65AF0 | 00000004 | [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/32A65AF0.7z) | Italian |
 > | 32B27560 | 00000005 | [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/32B27560.7z) | Japanese |
-> | 6E86CA27 | 00000006 | [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/6E86CA27.7z) | Russian |
-> | 795D12EB | 00000003 | [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/795D12EB.7z) | German |
+> | 6E86CA27 | 00000006 | [TU4](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/6E86CA27/TU4.7z) [TU5](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/6E86CA27/TU5.7z) [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/6E86CA27.7z) | Russian |
+> | 795D12EB | 00000003 | [TU2](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/795D12EB/TU2.7z) [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/795D12EB/TU3.7z) [TU4](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/795D12EB/TU4.7z) [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/795D12EB.7z) | German |
+> | 1C875EF0 | 0000000C | [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/1C875EF0.7z) | Unconfirmed |
+> | 399F05C2 | 0000000D | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/399F05C2.7z) | Unconfirmed |
 
 # Halo Wars 2
 | Available | Build | Type | Date | Notes |
