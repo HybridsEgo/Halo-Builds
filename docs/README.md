@@ -256,7 +256,7 @@
 | ❌ | N/A | DLC Milestone | 7-21-2010 | Anchor 9 Blockout | N/A |
 | ✅ | 11860.10.07.24.0147.omaha_relea | Chinese (Traditional) | 7-24-2010 | NTSCJ | D5F8036CA497AFADC59687E1566C10D3 |
 | ✅ | 11860.10.07.24.0147.omaha_relea | English | 7-24-2010 | NTSC | D5F8036CA497AFADC59687E1566C10D3 |
-| ✅ | 11860.10.07.24.0147.omaha_relea | French | 7-24-2010 | PAL | C4C5055F6C2B9A14F475CF27046D17EE |
+| ✅ | 11860.10.07.24.0147.omaha_relea | French | 7-24-2010 | NTSC | C4C5055F6C2B9A14F475CF27046D17EE |
 | ✅ | 11860.10.07.24.0147.omaha_relea | German | 7-24-2010 | PAL | 3C0CB47DCA0AA8CE32F4B45461F099B6 |
 | ✅ | 11860.10.07.24.0147.omaha_relea | Italian | 7-24-2010 | PAL | 241AE8BC553934C2327C305456D002AE |
 | ✅ | 11860.10.07.24.0147.omaha_relea | Japanese | 7-24-2010 | NTSCJ | 077604A1B6A4906BDC2FEE764896578C |
@@ -267,7 +267,7 @@
 | ✅ | 11860.10.07.24.0147.omaha_relea | Spanish (Traditional) | 7-24-2010 | PAL | 3034EDCC9AB5D62738495F1642D18BEE |
 | ✅ | 11860.10.07.24.0147.omaha_relea | Partner Discs (Silver Variant) | 7-24-2010 | XGD3 beta | DBBADFEBE890F4FAD1126638FFFFFDEB |
 | ✅ | 11860.10.07.24.0147.omaha_relea | Partner Discs (Green Variant) | 7-24-2010 | XGD3 beta | DBBADFEBE890F4FAD1126638FFFFFDEB |
-| ✅ | 11860.10.07.24.0147.omaha_relea | Partner Discs (Alternate Silver Variant) | 7-24-2010 | HCDF beta | N/A |
+| ✅ | 11860.10.07.24.0147.omaha_relea | Partner Discs (Alternate Silver Variant) | 7-24-2010 | HCDF beta | B21B7BAF54A3402993F21C87FD91511A |
 | ✅ | *11860.10.07.24.0147 | Cache build | 7-24-2010 | Postdates the release by 18 minutes | N/A |
 | ❌ | N/A | Milestone | 7-29-2010 | Omaha RTX Unofficial| N/A |
 | ❌ | N/A | Milestone | 7-30-2010 | Omaha RTX Marketing Influencer | N/A |
@@ -280,17 +280,17 @@
 | ✅ | 00095.11.04.09.1509.demo | Demo | 5-24-2011 | Demo | 00000000000000000000000000000000 |
 | ✅ | 11883.10.10.25.1227 | Tags build | 7-7-2011 | dlc 1 ship tag test | N/A |
 | ✅ | 12065.11.08.24.1738.tu1actual | TU1 | 8-24-2011 | Title update 1 | D5F8036CA497AFADC59687E1566C10D3 |
-| ✅ | *12065.11.08.24.1738.tu1actual | TU1 | 8-24-2011 | CEA (TU1) | 634FE0D37A6A592D3B0C721100394009 |
+| ✅ | *12065.11.08.24.1738.tu1actual | TU1 | 8-24-2011 | CEA Multiplayer (TU1) | 634FE0D37A6A592D3B0C721100394009 |
 
 ## Title updates
 > | MediaId | Base Version | Link | Notes |
 > | ------- | ------------ | ---- | ----- |
 > | 046D17EE | 00000002 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/046D17EE.7z)| French |
 > | 05059954 | 00000011 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/05059954.7z)| None |
-> | 25148C14 | 00000007 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/25148C14.7z)| None |
+> | 25148C14 | 00000007 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/25148C14.7z)| Spanish (Mexican) |
 > | 31D86FE7 | 0000000D | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/31D86FE7.7z)| None |
 > | 42D18BEE | 00000009 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/42D18BEE.7z)| Spanish (Traditional) |
-> | 566C10D3 | 00000001 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/566C10D3.7z)| English & Chinese (Traditional) |
+> | 566C10D3 | 00000001 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/566C10D3.7z)| English |
 > | 56D002AE | 00000004 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/56D002AE.7z)| Italian |
 > | 4896578C | 00000005 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/4896578C.7z)| Japanese |
 > | 0F6E5B5E | 00000006 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/0F6E5B5E.7z)| Korean |
@@ -298,11 +298,10 @@
 > | FFFFFDEB | 00000013 | ❌ | Partner Discs |
 > | 585FC053 | 0000000B | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/585FC053.7z)| None |
 > | 5B7A8B59 | 00000013 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/5B7A8B59.7z)| None |
+> | 5DF17588 | 00000014 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/5DF17588.7z)| None |
 > | 61F099B6 | 00000003 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/61F099B6.7z)| German |
-> | 63681F4C | 0000000A | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/63681F4C.7z)| None |
-> | 00394009 | 00000067 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/00394009/TU1.7z) [TU2](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/00394009/TU2.7z) | CEA |
+> | 63681F4C | 0000000A | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/63681F4C.7z)| Chinese (Traditional) |
 > | 66ED1214 | 00000103 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/66ED1214/TU1.7z) | Pre-Beta |
-> | N/A | N/A | ❌ | Spanish (Mexican) |
 > | N/A | N/A | ❌ | Polish |
 
 # Halo 3
@@ -1455,6 +1454,21 @@
 | ✅ | 01.07.30.0450 | PC Beta | 7-30-2003 | |
 | ✅ | 01.08.05.0452 | PC Demo Beta | 8-6-2003 | Pre-Gold |
 | ✅ | | PC Demo | 9-30-2003 | |
+
+# Halo: CE Anniversary
+| Available | Build | Type | Date | Notes | MediaId |
+| --------- | ----- | ---- | ---- | ----- | ------- |
+| ✅ | HCEX 2011-06-24_16-41 | Prototype | 6-24-2011 | Art changelist 1624974 | N/A |
+| ✅ | HCEX 2011-07-01_19-58 | Prototype | 7-1-2011 | Code changelist 83424, art changelist 1630941 | N/A |
+| ✅ | HCEX 2011-07-08_17-53 | Prototype | 7-8-2011 | Code changelist 83691, art changelist 1636786 | N/A |
+| ✅ | HCEX 2011-07-21_17-53 | Prototype | 7-21-2011 | Code changelist 84258, art changelist 1647595 | N/A |
+| ✅ | X360_110728_1836_HCEX_branch_11_07_26_all_ | Prototype | 7-28-2011 | Code changelist 84513, art changelist 1653958 | N/A |
+| ✅ | 01.00.01.0563 (Oct 6 2011 21:41:11) | Retail | 10-6-2011 | Campaign | 634FE0D37A6A592D3B0C721100394009 |
+
+## Title updates
+> | MediaId | Base Version | Link | Notes |
+> | ------- | ------------ | ---- | ----- |
+> | 00394009 | 00000067 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/00394009/TU1.7z) [TU2](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/00394009/TU2.7z) | None |
 
 # Halo Online
 | Available | Build | Type | Date | Notes |
