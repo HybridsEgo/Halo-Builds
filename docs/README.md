@@ -292,8 +292,8 @@
 > | 42D18BEE | 00000009 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/42D18BEE.7z)| Spanish (Traditional) |
 > | 566C10D3 | 00000001 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/566C10D3.7z)| English & Chinese (Traditional) |
 > | 56D002AE | 00000004 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/56D002AE.7z)| Italian |
-> | 4896578C | 00000005 | ❌ | Japanese |
-> | 0F6E5B5E | 00000006 | ❌ | Korean |
+> | 4896578C | 00000005 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/4896578C.7z)| Japanese |
+> | 0F6E5B5E | 00000006 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/0F6E5B5E.7z)| Korean |
 > | 1826D881 | 00000008 | ❌ | Portuguese |
 > | FFFFFDEB | 00000013 | ❌ | Partner Discs |
 > | 585FC053 | 0000000B | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/585FC053.7z)| None |
