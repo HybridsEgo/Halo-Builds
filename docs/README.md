@@ -294,7 +294,7 @@
 > | 56D002AE | 00000004 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/56D002AE.7z)| Italian |
 > | 4896578C | 00000005 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/4896578C.7z)| Japanese |
 > | 0F6E5B5E | 00000006 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/0F6E5B5E.7z)| Korean |
-> | 1826D881 | 00000008 | ❌ | Portuguese |
+> | 1826D881 | 00000008 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/1826D881.7z)| Portuguese |
 > | FFFFFDEB | 00000013 | ❌ | Partner Discs |
 > | 585FC053 | 0000000B | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/585FC053.7z)| None |
 > | 5B7A8B59 | 00000013 | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/reach/5B7A8B59.7z)| None |
@@ -1010,13 +1010,14 @@
 > | ------- | ------------ | ---- | ----- |
 > | 1B3DCDA5 | 00000008 | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/1B3DCDA5.7z) | Japanese |
 > | 1CDE207A | 0000002C | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/1CDE207A.7z) | German |
-> | 266FAB17 | 00000007 | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/266FAB17.7z) | Unconfirmed |
+> | 266FAB17 | 00000007 | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/266FAB17.7z) | Chinese (Traditional) |
 > | 38EE4C8B | 0000003B | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/38EE4C8B.7z) | Unconfirmed |
 > | 3DFC2730 | 00000005 | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/3DFC2730.7z) | Spanish (Mexican) |
 > | 543B3F61 | 00000002 | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/543B3F61.7z) | French |
 > | 580B4651 | 00000003 | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/580B4651.7z) | Italian |
 > | 5FB8D7D8 | 0000000A | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/5FB8D7D8.7z) | Portuguese |
-> | 699E0227 | 0000002A<br>0000002F | [TU1/TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/699E0227.7z) | English |
+> | 699E0227 | 0000002A | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/699E0227.7z) | English |
+> | 2BCF91BB | 0000002F | [TU1](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/699E0227.7z) | Unconfirmed (in the 699E0227 archive) |
 > | 77C91AB1 | 00000006 | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/77C91AB1.7z) | Korean |
 > | 7CC94155 | 00000009 | [TU3](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halo3/7CC94155.7z) | Spanish (Traditional) |
 
