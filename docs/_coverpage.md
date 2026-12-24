@@ -3,5 +3,5 @@
 
 # Halo Builds
 
-[Modern Builds](#halo-the-master-chief-collection)
+[Modern Builds](#halo-campaign-evolved)
 [Legacy Builds](#halo-reach)
