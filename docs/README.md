@@ -1391,11 +1391,23 @@
 | ✅ | 153945 | | 12-12-2008 | Build 1163 | |
 | ✅ | | | 11-09-2009 | Bonfire Studios Test Game | |
 | ✅ | | Retail | 2-26-2009 | English | 320D3DC7DF96B5DD48B2BC6363AA304D |
-| ✅ | | Retail | 2-26-2009 | Unconfirmed | 029E45E73EE4C35C4F14B86132B27560 |
-| ✅ | | Retail | 2-26-2009 | Unconfirmed | F18B4E7E73C0B252BDF827A332A65AF0 |
-| ✅ | | Retail | 2-26-2009 | Unconfirmed | 1D3972DA214805C51867B78D6E86CA27 |
-| ✅ | | Retail | 2-26-2009 | Unconfirmed | 43AC4D81C9CB2EC37A0AAED93B7B2806 |
-| ✅ | | Retail | 2-26-2009 | Unconfirmed | 50F9DBBB8FB73C664A2E2E492648B23F |
+| ✅ | | Retail | 2-26-2009 | Japanese | 029E45E73EE4C35C4F14B86132B27560 |
+| ✅ | | Retail | 2-26-2009 | Italian | F18B4E7E73C0B252BDF827A332A65AF0 |
+| ✅ | | Retail | 2-26-2009 | Russian | 1D3972DA214805C51867B78D6E86CA27 |
+| ✅ | | Retail | 2-26-2009 | French | 43AC4D81C9CB2EC37A0AAED93B7B2806 |
+| ✅ | | Retail | 2-26-2009 | Multi | 50F9DBBB8FB73C664A2E2E492648B23F |
+| ✅ | | Retail | 2-26-2009 | German | 152158D236F2B88796D3F01E795D12EB |
+
+## Title updates
+> | MediaId | Base Version | Link | Notes |
+> | ------- | ------------ | ---- | ----- |
+> | 63AA304D | 0000000A | [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/63AA304D.7z) | English |
+> | 3B7B2806 | 00000002 | [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/3B7B2806.7z) | French |
+> | 2648B23F | 0000000B | [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/2648B23F.7z) | Multi |
+> | 32A65AF0 | 00000004 | [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/32A65AF0.7z) | Italian |
+> | 32B27560 | 00000005 | [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/32B27560.7z) | Japanese |
+> | 6E86CA27 | 00000006 | [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/6E86CA27.7z) | Russian |
+> | 795D12EB | 00000003 | [TU6](https://github.com/HybridsEgo/Halo-Builds/raw/main/title%20updates/halowars/795D12EB.7z) | German |
 
 # Halo Wars 2
 | Available | Build | Type | Date | Notes |
