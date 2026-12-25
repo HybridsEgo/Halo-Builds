@@ -1385,18 +1385,18 @@
 # Halo wars
 | Available | Build | Type | Date | Notes | MediaId |
 | --------- | ----- | ---- | ---- | ----- | ------- |
-| ✅ | 093106 | Alpha | 2-21-2008 | | |
+| ✅ | 72713 | Alpha | 2-21-2008 | Build 60 | |
 | ✅ | | San Fran Showcase / Demo | 11-06-2008 | | |
 | ✅ | 152826 | | 11-21-2008 | Build 1138 | |
 | ✅ | 153945 | | 12-12-2008 | Build 1163 | |
 | ✅ | | | 11-09-2009 | Bonfire Studios Test Game | |
-| ✅ | | Retail | 2-26-2009 | English | 320D3DC7DF96B5DD48B2BC6363AA304D |
-| ✅ | | Retail | 2-26-2009 | Japanese | 029E45E73EE4C35C4F14B86132B27560 |
-| ✅ | | Retail | 2-26-2009 | Italian | F18B4E7E73C0B252BDF827A332A65AF0 |
-| ✅ | | Retail | 2-26-2009 | Russian | 1D3972DA214805C51867B78D6E86CA27 |
-| ✅ | | Retail | 2-26-2009 | French | 43AC4D81C9CB2EC37A0AAED93B7B2806 |
-| ✅ | | Retail | 2-26-2009 | Multi | 50F9DBBB8FB73C664A2E2E492648B23F |
-| ✅ | | Retail | 2-26-2009 | German | 152158D236F2B88796D3F01E795D12EB |
+| ✅ | Dec 29 2008 21:40:04 | Retail | 2-26-2009 | English | 320D3DC7DF96B5DD48B2BC6363AA304D |
+| ✅ | Dec 29 2008 21:40:04 | Retail | 2-26-2009 | Japanese | 029E45E73EE4C35C4F14B86132B27560 |
+| ✅ | Dec 29 2008 21:40:04 | Retail | 2-26-2009 | Italian | F18B4E7E73C0B252BDF827A332A65AF0 |
+| ✅ | Dec 29 2008 21:40:04 | Retail | 2-26-2009 | Russian | 1D3972DA214805C51867B78D6E86CA27 |
+| ✅ | Dec 29 2008 21:40:04 | Retail | 2-26-2009 | French | 43AC4D81C9CB2EC37A0AAED93B7B2806 |
+| ✅ | Dec 29 2008 21:40:04 | Retail | 2-26-2009 | Multi | 50F9DBBB8FB73C664A2E2E492648B23F |
+| ✅ | Dec 29 2008 21:40:04 | Retail | 2-26-2009 | German | 152158D236F2B88796D3F01E795D12EB |
 
 ## Title updates
 > | MediaId | Base Version | Link | Notes |
@@ -1434,6 +1434,10 @@
 | ✅ | | (e3_04_6966) Multiplayer Alpha | 5-6-2004 | |
 | ✅ | | Multiplayer Beta | 6-28-2004 | |
 | ❌ | Pre-Cert 02.08.28.09214 | DLC Map prototype | 8-28-2004 | |
+| ✅ | 02.09.15.09656 | Debug, Fastcap, Nearship, Profile, Symbols | 9-15-2004 | Executables and symbol maps only |
+| ✅ | 02.09.17.09696 | Debug, Fastcap, Nearship, Profile, Symbols | 9-17-2004 | Executables and symbol maps only (maps for Profile and Symbols) |
+| ✅ | 02.09.26.09808 | Nearship, Ship | 9-26-2004 | Executables and symbol maps only |
+| ✅ | 02.09.27.09809 | Nearship, Profile, Ship | 9-27-2004 | Executables and symbol maps only |
 
 # Halo 2 Vista
 | Available | Build | Type | Date | Notes |
@@ -1467,7 +1471,7 @@
 | ✅ | 01.05.22.0268 | PC Beta | 5-22-2003 | Campaign Beta 1 |
 | ✅ | 01.07.30.0450 | PC Beta | 7-30-2003 | |
 | ✅ | 01.08.05.0452 | PC Demo Beta | 8-6-2003 | Pre-Gold |
-| ✅ | | PC Demo | 9-30-2003 | |
+| ✅ | 01.00.00.0578 | PC Demo | 9-30-2003 | Halo Trial, includes PDB |
 
 # Halo: CE Anniversary
 | Available | Build | Type | Date | Notes | MediaId |
